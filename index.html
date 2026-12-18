@@ -22,23 +22,28 @@
     <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="manifest" href="./manifest.json" />
 
-<<<<<<< HEAD
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       html,
       body {
-        height: 100%;
         margin: 0;
         padding: 0;
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        overflow: hidden;
+        position: fixed;
+        inset: 0;
         background-color: #000000;
       }
-      body {
-        overflow: hidden;
-      }
       #root {
-        display: flex;
+        position: fixed;
+        inset: 0;
+        width: 100%;
         height: 100%;
-        flex: 1;
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
         background-color: #000000;
       }
     </style>
@@ -47,100 +52,6 @@
   <body>
     <noscript>請啟用 JavaScript 以使用跆拳道評分系統。</noscript>
     <div id="root"></div>
-    <script src="./static/js/web/index-aa871d15ca1968c60c6174726fac9a3f.js" defer></script>
+    <script src="./static/js/web/index-315bf851c0fcfa8bb7ccdf8e87aaad50.js" defer></script>
   </body>
 </html>
-=======
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/Exam4.0/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="testflutter">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png">
-
-  <title>testflutter</title>
-  <link rel="manifest" href="manifest.json">
-  <style id="splash-screen-style">
-    html {
-      height: 100%
-    }
-
-    body {
-      margin: 0;
-      min-height: 100%;
-      background-color: #000000;
-          background-size: 100% 100%;
-    }
-
-    .center {
-      margin: 0;
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      -ms-transform: translate(-50%, -50%);
-      transform: translate(-50%, -50%);
-    }
-
-    .contain {
-      display:block;
-      width:100%; height:100%;
-      object-fit: contain;
-    }
-
-    .stretch {
-      display:block;
-      width:100%; height:100%;
-    }
-
-    .cover {
-      display:block;
-      width:100%; height:100%;
-      object-fit: cover;
-    }
-
-    .bottom {
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      -ms-transform: translate(-50%, 0);
-      transform: translate(-50%, 0);
-    }
-
-    .bottomLeft {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-    }
-
-    .bottomRight {
-      position: absolute;
-      bottom: 0;
-      right: 0;
-    }
-  </style>
-  <script id="splash-screen-script">
-    function removeSplashFromWeb() {
-      document.getElementById("splash")?.remove();
-      document.getElementById("splash-branding")?.remove();
-      document.body.style.background = "transparent";
-    }
-  </script>
-  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
-</head>
-<body>
-  <script src="flutter_bootstrap.js" async=""></script>
-
-
-</body></html>
->>>>>>> e7ec879d88803b7c5fe1d131d5816acedb6dc88f
